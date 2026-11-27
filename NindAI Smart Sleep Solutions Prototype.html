@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NindAI | Smart AI Sleep Solutions Pakistan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#070B19',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        lavender: {
+                            50: '#F5F3FF',
+                            100: '#EDE9FE',
+                            200: '#DDD6FE',
+                            300: '#C4B5FD',
+                            400: '#A78BFA',
+                            500: '#8B5CF6',
+                            600: '#7C3AED',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #8B5CF6;
+            cursor: pointer;
+            margin-top: -6px;
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+            transition: transform 0.15s ease-in-out;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #334155;
+            border-radius: 999px;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(196, 181, 253, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-lavender-500 selection:text-white">
+
+    <!-- Top Academic Banner -->
+    <div class="bg-navy-950 text-lavender-200 text-xs py-2 px-4 text-center border-b border-navy-800">
+        <span>BBA Financial Management Prototype • Course Instructor: Huma Abubakar • All Figures in PKR</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md text-white border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-lavender-400 to-lavender-600 flex items-center justify-center shadow-lg shadow-lavender-500/30">
+                        <i class="fa-solid fa-moon text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-xl tracking-tight text-white">Nind<span class="text-lavender-400">AI</span></span>
+                        <span class="hidden sm:inline-block text-[10px] uppercase tracking-widest text-lavender-300 ml-2 bg-navy-800 px-2 py-0.5 rounded-full">Pakistan</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#products" class="hover:text-lavender-300 transition">Products & Pricing</a>
+                    <a href="#startup-costs" class="hover:text-lavender-300 transition">Startup Capital</a>
+                    <a href="#calculator" class="hover:text-lavender-300 transition">Profit Calculator</a>
+                    <a href="#order" class="hover:text-lavender-300 transition">Sample Order</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="flex items-center space-x-3">
+                    <a href="#order" class="bg-lavender-500 hover:bg-lavender-600 text-white text-sm font-semibold px-4 py-2 rounded-xl transition shadow-md shadow-lavender-500/20">
+                        Pre-Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-navy-950 via-navy-900 to-navy-800 text-white pt-16 pb-24 lg:pt-24 lg:pb-32">
+        <!-- Decorative Ambient Glows -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-lavender-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-navy-800/80 border border-lavender-400/30 rounded-full px-4 py-1.5 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-lavender-400 animate-pulse"></span>
+                        <span class="text-xs font-medium text-lavender-200 tracking-wide">Smart AI Sleep Solutions Pakistan</span>
+                    </div>
+                    
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                        Meet <span class="text-transparent bg-clip-text bg-gradient-to-r from-lavender-300 via-lavender-400 to-indigo-300">NindAI</span>:<br>
+                        Engineered for Deep Pakistani Sleep.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Say goodbye to restless summer nights, cervical neck strain, and snoring. NindAI combines orthopedic memory foam with embedded acoustic sensors and active micro-cooling tailored for urban lifestyles in Karachi, Lahore, and Islamabad.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#products" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-lavender-500 hover:bg-lavender-600 text-white font-semibold text-sm shadow-lg shadow-lavender-500/30 transition flex items-center justify-center gap-2">
+                            <span>Explore Smart Pillows</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#calculator" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 text-lavender-200 font-semibold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>View Financial Model</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-navy-800 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display text-2xl font-bold text-white">94%</p>
+                            <p class="text-xs text-slate-400">Snore Reduction</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl font-bold text-lavender-300">-4°C</p>
+                            <p class="text-xs text-slate-400">Active Gel Cooling</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl font-bold text-white">PKR 8.5k</p>
+                            <p class="text-xs text-slate-400">Starting Price</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Visual Illustration -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-wave-square text-lavender-400"></i>
+                                <span class="text-xs font-semibold uppercase tracking-wider text-lavender-200">Live Sleep Telemetry Demo</span>
+                            </div>
+                            <span class="text-xs bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-full font-medium">AI Active</span>
+                        </div>
+
+                        <!-- Custom SVG Smart Pillow Graphic -->
+                        <div class="bg-navy-950/80 rounded-2xl p-6 mb-6 border border-navy-800 flex flex-col items-center">
+                            <svg viewBox="0 0 320 150" class="w-full max-w-[280px] h-auto drop-shadow-lg">
+                                <defs>
+                                    <linearGradient id="pillowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#EDE9FE" />
+                                        <stop offset="50%" stop-color="#DDD6FE" />
+                                        <stop offset="100%" stop-color="#A78BFA" />
+                                    </linearGradient>
+                                    <filter id="glow">
+                                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                        <feMerge>
+                                            <feMergeNode in="coloredBlur"/>
+                                            <feMergeNode in="SourceGraphic"/>
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <!-- Ergonomic Pillow Shape -->
+                                <path d="M40,40 Q160,20 280,40 Q295,75 280,110 Q160,130 40,110 Q25,75 40,40 Z" fill="url(#pillowGrad)" />
+                                <!-- Contour Line -->
+                                <path d="M60,55 Q160,42 260,55" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+                                <!-- Embedded AI Sensor Nodes -->
+                                <circle cx="110" cy="75" r="7" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5" filter="url(#glow)"/>
+                                <circle cx="160" cy="72" r="9" fill="#0F172A" stroke="#10B981" stroke-width="2.5" filter="url(#glow)"/>
+                                <circle cx="210" cy="75" r="7" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5" filter="url(#glow)"/>
+                                <!-- Connecting Neural Paths -->
+                                <line x1="117" y1="75" x2="151" y2="72" stroke="#7C3AED" stroke-width="1.5"/>
+                                <line x1="169" y1="72" x2="203" y2="75" stroke="#7C3AED" stroke-width="1.5"/>
+                            </svg>
+                            <p class="text-xs text-lavender-200 mt-3 font-medium">Dual Acoustic Mic + Micro-Elevation Air Bladder</p>
+                        </div>
+
+                        <!-- Simulated Sensor Readouts -->
+                        <div class="grid grid-cols-2 gap-3 text-left">
+                            <div class="bg-navy-900/90 p-3.5 rounded-xl border border-navy-700/70">
+                                <span class="text-[11px] text-slate-400 block">Cervical Alignment</span>
+                                <span class="text-sm font-bold text-white mt-0.5 block">Optimal (98%)</span>
+                            </div>
+                            <div class="bg-navy-900/90 p-3.5 rounded-xl border border-navy-700/70">
+                                <span class="text-[11px] text-slate-400 block">Surface Temp</span>
+                                <span class="text-sm font-bold text-lavender-300 mt-0.5 block">22.5°C Cooling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PRODUCTS & PRICING SECTION (PKR) -->
+    <section id="products" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-lavender-600 font-semibold text-xs uppercase tracking-widest bg-lavender-50 px-3 py-1 rounded-full">Product Lineup</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-900 mt-3 mb-4">Smart Comfort for Every Sleeper</h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Locally assembled in Pakistan with imported micro-sensors and breathable hypoallergenic bamboo covers. Select a model to pre-populate your sample order.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Tier 1: NindAI Lite -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 flex flex-col justify-between hover:shadow-xl hover:border-lavender-300 transition duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="bg-slate-200 text-navy-800 text-xs font-semibold px-3 py-1 rounded-full">Essential</span>
+                            <i class="fa-solid fa-feather text-lavender-500 text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-navy-900">NindAI Lite</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-6">Smart Sleep Tracking & Ergonomic Support</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-200">
+                            <span class="text-sm text-slate-500 font-medium">PKR</span>
+                            <span class="font-display text-4xl font-extrabold text-navy-900">8,500</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>High-density orthopedic memory foam</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Bluetooth sleep cycle & REM tracker app</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Gentle vibration smart wake-up alarm</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Washable organic cotton cover</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectProduct('NindAI Lite (PKR 8,500)')" class="w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>Add to Order</span>
+                    </button>
+                </div>
+
+                <!-- Tier 2: NindAI Pro (Featured / Most Popular) -->
+                <div class="bg-navy-900 text-white rounded-3xl p-8 border-2 border-lavender-400 shadow-2xl relative flex flex-col justify-between transform md:-translate-y-3">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-lavender-500 to-indigo-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
+                        Most Popular Flagship
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-start mb-4 mt-2">
+                            <span class="bg-lavender-500/20 text-lavender-300 text-xs font-semibold px-3 py-1 rounded-full">AI Flagship</span>
+                            <i class="fa-solid fa-microchip text-lavender-400 text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white">NindAI Pro</h3>
+                        <p class="text-xs text-lavender-200 mt-1 mb-6">Snore-Detect & Active Temperature Control</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-navy-700">
+                            <span class="text-sm text-lavender-300 font-medium">PKR</span>
+                            <span class="font-display text-4xl font-extrabold text-white">15,000</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span><strong class="text-white">AI Snore-Detect:</strong> Auto-adjusts head elevation gently</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span><strong class="text-white">Dual-Zone Climate:</strong> Active cooling (18°C–28°C)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span>Full iOS & Android AI Sleep Coach dashboard</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span>1-Year replacement warranty across Pakistan</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectProduct('NindAI Pro (PKR 15,000)')" class="w-full py-3.5 px-5 rounded-xl bg-lavender-500 hover:bg-lavender-600 text-white font-semibold text-sm shadow-lg shadow-lavender-500/30 transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>Add to Order</span>
+                    </button>
+                </div>
+
+                <!-- Tier 3: NindAI Orthopedic Gel -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 flex flex-col justify-between hover:shadow-xl hover:border-lavender-300 transition duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="bg-lavender-100 text-lavender-700 text-xs font-semibold px-3 py-1 rounded-full">Thermal Relief</span>
+                            <i class="fa-solid fa-snowflake text-lavender-500 text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-navy-900">NindAI Orthopedic Gel</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-6">Cooling Gel Grid + Posture Telemetry</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-200">
+                            <span class="text-sm text-slate-500 font-medium">PKR</span>
+                            <span class="font-display text-4xl font-extrabold text-navy-900">11,500</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Phase-change cooling gel layer for hot summers</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Cervical spine posture sensors & app alerts</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Zero-battery passive thermal dissipation</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Breathable ice-silk zippered cover</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectProduct('NindAI Orthopedic Gel (PKR 11,500)')" class="w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>Add to Order</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. STARTUP COSTS BREAKDOWN SECTION (PKR 600,000) -->
+    <section id="startup-costs" class="py-20 bg-lavender-50/70 border-y border-lavender-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Summary Card -->
+                <div class="lg:col-span-5">
+                    <span class="text-lavender-700 font-semibold text-xs uppercase tracking-widest bg-lavender-200/70 px-3 py-1 rounded-full">Initial Capital Plan</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-900 mt-3 mb-4">Startup Costs Breakdown</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                        To launch NindAI in Pakistan with an initial batch of 50 smart pillows, R&D prototyping, e-commerce setup, and digital marketing, our total initial capital requirement is carefully budgeted at <strong class="text-navy-900">PKR 600,000</strong>.
+                    </p>
+
+                    <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs uppercase tracking-wider text-lavender-300 font-semibold">Total Startup Capital</span>
+                            <i class="fa-solid fa-vault text-lavender-400"></i>
+                        </div>
+                        <div class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4">
+                            PKR 600,000
+                        </div>
+                        <div class="space-y-2 pt-4 border-t border-navy-800 text-xs text-slate-300">
+                            <div class="flex justify-between">
+                                <span>• Personal Savings (Founders):</span>
+                                <span class="font-semibold text-white">PKR 300,000 (50%)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>• Family Seed Support:</span>
+                                <span class="font-semibold text-white">PKR 180,000 (30%)</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>• Angel Partner Investment:</span>
+                                <span class="font-semibold text-white">PKR 120,000 (20%)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Cost Breakdown Bars -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-lavender-200/80">
+                    <h3 class="font-display text-lg font-bold text-navy-900 mb-6 flex items-center justify-between">
+                        <span>Capital Allocation by Category</span>
+                        <span class="text-xs font-normal text-slate-500">100% Allocated</span>
+                    </h3>
+
+                    <div class="space-y-6">
+                        <!-- Item 1 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-navy-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-microchip text-lavender-600"></i>
+                                    Inventory & R&D Components (50 Units)
+                                </span>
+                                <span class="text-navy-900">PKR 300,000 <span class="text-slate-400 font-normal">(50.0%)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-navy-900 h-3 rounded-full" style="width: 50%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-navy-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-bullhorn text-lavender-600"></i>
+                                    Digital Marketing & Launch Ads (Meta/TikTok)
+                                </span>
+                                <span class="text-navy-900">PKR 100,000 <span class="text-slate-400 font-normal">(16.7%)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-lavender-600 h-3 rounded-full" style="width: 16.7%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-navy-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-shield-halved text-lavender-600"></i>
+                                    Working Capital Reserve
+                                </span>
+                                <span class="text-navy-900">PKR 80,000 <span class="text-slate-400 font-normal">(13.3%)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-lavender-500 h-3 rounded-full" style="width: 13.3%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-navy-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-laptop-code text-lavender-600"></i>
+                                    Website & App UI Setup
+                                </span>
+                                <span class="text-navy-900">PKR 60,000 <span class="text-slate-400 font-normal">(10.0%)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-indigo-500 h-3 rounded-full" style="width: 10%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-navy-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-box-open text-lavender-600"></i>
+                                    Packaging & Branding
+                                </span>
+                                <span class="text-navy-900">PKR 60,000 <span class="text-slate-400 font-normal">(10.0%)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                <div class="bg-lavender-400 h-3 rounded-full" style="width: 10%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE MONTHLY FINANCIAL & PROFIT CALCULATOR -->
+    <section id="calculator" class="py-20 bg-navy-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-lavender-300 font-semibold text-xs uppercase tracking-widest bg-navy-800 border border-lavender-500/30 px-3.5 py-1 rounded-full">Interactive Financial Model</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">Monthly Sales & Profit Simulator</h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Adjust monthly sales volume, average selling price, and operating expenses to simulate NindAI's monthly profitability in Pakistani Rupees (PKR).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Left Controls -->
+                <div class="lg:col-span-6 bg-navy-900 rounded-3xl p-6 sm:p-8 border border-navy-800 flex flex-col justify-between">
+                    <div class="space-y-8">
+                        <!-- Control 1: Units Sold -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="unitsSlider" class="text-sm font-semibold text-lavender-200">Units Sold Per Month</label>
+                                <div class="flex items-center bg-navy-800 border border-navy-700 rounded-xl px-3 py-1">
+                                    <input type="number" id="unitsInput" value="55" min="5" max="300" class="w-16 bg-transparent text-right font-display font-bold text-white focus:outline-none">
+                                    <span class="text-xs text-slate-400 ml-1.5">units</span>
+                                </div>
+                            </div>
+                            <input type="range" id="unitsSlider" min="5" max="300" value="55" class="w-full">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                <span>5 units</span>
+                                <span>Baseline: 55 units</span>
+                                <span>300 units</span>
+                            </div>
+                        </div>
+
+                        <!-- Control 2: Average Selling Price -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="priceSlider" class="text-sm font-semibold text-lavender-200">Average Selling Price (PKR)</label>
+                                <div class="flex items-center bg-navy-800 border border-navy-700 rounded-xl px-3 py-1">
+                                    <span class="text-xs text-slate-400 mr-1.5">PKR</span>
+                                    <input type="number" id="priceInput" value="12000" min="8500" max="15000" step="500" class="w-20 bg-transparent text-right font-display font-bold text-white focus:outline-none">
+                                </div>
+                            </div>
+                            <input type="range" id="priceSlider" min="8500" max="15000" step="500" value="12000" class="w-full">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                <span>PKR 8,500 (Lite)</span>
+                                <span>Blended: PKR 12,000</span>
+                                <span>PKR 15,000 (Pro)</span>
+                            </div>
+                        </div>
+
+                        <!-- Control 3: Monthly Operating Expenses -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="expenseSlider" class="text-sm font-semibold text-lavender-200">Total Monthly Expenses (PKR)</label>
+                                <div class="flex items-center bg-navy-800 border border-navy-700 rounded-xl px-3 py-1">
+                                    <span class="text-xs text-slate-400 mr-1.5">PKR</span>
+                                    <input type="number" id="expenseInput" value="410000" min="150000" max="1500000" step="10000" class="w-24 bg-transparent text-right font-display font-bold text-white focus:outline-none">
+                                </div>
+                            </div>
+                            <input type="range" id="expenseSlider" min="150000" max="1500000" step="10000" value="410000" class="w-full">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+                                <span>PKR 150k</span>
+                                <span>Baseline: PKR 410,000</span>
+                                <span>PKR 1.5M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-navy-800 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Includes COGS, Ads, Courier & Salaries</span>
+                        <button onclick="resetCalculator()" class="text-xs font-semibold text-lavender-400 hover:text-lavender-300 underline cursor-pointer">
+                            Reset Defaults
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Live Financial Outputs -->
+                <div class="lg:col-span-6 flex flex-col justify-between gap-4">
+                    <!-- Top Metric Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Monthly Revenue -->
+                        <div class="bg-navy-900 rounded-3xl p-6 border border-navy-800">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Monthly Revenue</span>
+                                <div class="w-8 h-8 rounded-lg bg-lavender-500/15 flex items-center justify-center text-lavender-400">
+                                    <i class="fa-solid fa-arrow-trend-up"></i>
+                                </div>
+                            </div>
+                            <p id="displayRevenue" class="font-display text-2xl sm:text-3xl font-extrabold text-white">PKR 660,000</p>
+                            <p class="text-xs text-slate-400 mt-1">Gross Monthly Sales</p>
+                        </div>
+
+                        <!-- Total Expenses -->
+                        <div class="bg-navy-900 rounded-3xl p-6 border border-navy-800">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Total Expenses</span>
+                                <div class="w-8 h-8 rounded-lg bg-rose-500/15 flex items-center justify-center text-rose-400">
+                                    <i class="fa-solid fa-receipt"></i>
+                                </div>
+                            </div>
+                            <p id="displayExpenses" class="font-display text-2xl sm:text-3xl font-extrabold text-rose-300">PKR 410,000</p>
+                            <p class="text-xs text-slate-400 mt-1">COGS + Operating Costs</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlighted Net Profit & Margin Card -->
+                    <div id="profitCard" class="bg-gradient-to-br from-navy-800 to-navy-900 rounded-3xl p-6 sm:p-8 border border-lavender-400/40 shadow-xl flex-grow flex flex-col justify-center">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-widest text-lavender-300">Estimated Monthly Net Profit</span>
+                            <span id="profitStatusBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300">
+                                Profitable
+                            </span>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 my-2">
+                            <p id="displayProfit" class="font-display text-3xl sm:text-5xl font-extrabold text-emerald-400">
+                                PKR 250,000
+                            </p>
+                            <div class="bg-navy-950/70 px-4 py-2 rounded-2xl border border-navy-700">
+                                <span class="text-xs text-slate-400 block">Net Profit Margin</span>
+                                <span id="displayMargin" class="font-display text-xl font-bold text-lavender-300">37.88%</span>
+                            </div>
+                        </div>
+
+                        <p id="paybackNote" class="text-xs text-slate-300 mt-4 pt-4 border-t border-navy-700/70">
+                            At this rate, initial startup capital (PKR 600,000) is recovered in <strong class="text-white">2.4 months</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT & SAMPLE ORDER REQUEST SECTION -->
+    <section id="order" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Left Contact Info -->
+                <div class="lg:col-span-5">
+                    <span class="text-lavender-600 font-semibold text-xs uppercase tracking-widest bg-lavender-50 px-3 py-1 rounded-full">Direct Customer Portal</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-900 mt-3 mb-4">Request a Sample or Pre-Order</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mb-8 leading-relaxed">
+                        Experience better sleep with Cash-on-Delivery (COD) available across major Pakistani cities. Fill out the order inquiry form and our sleep specialist will confirm your dispatch via WhatsApp.
+                    </p>
+
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-lavender-100 text-lavender-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Assembly & Experience Studio</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Plot 14-C, Shahrah-e-Faisal, PECHS Block 6, Karachi, Pakistan</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-lavender-100 text-lavender-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">WhatsApp & Customer Support</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">+92 300 8291026 (Mon–Sat, 10 AM – 8 PM PKT)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-lavender-100 text-lavender-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Business & B2B Inquiries</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">orders@nindai.pk</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Order Form -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+                    <form id="orderForm" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Full Name -->
+                            <div>
+                                <label for="customerName" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-2">Full Name *</label>
+                                <input type="text" id="customerName" required placeholder="e.g., Ayesha Siddiqui"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-lavender-500 focus:ring-2 focus:ring-lavender-200 transition">
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div>
+                                <label for="customerPhone" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-2">Pakistani Mobile Number *</label>
+                                <input type="tel" id="customerPhone" required placeholder="e.g., 0300-1234567"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-lavender-500 focus:ring-2 focus:ring-lavender-200 transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- City Dropdown -->
+                            <div>
+                                <label for="customerCity" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-2">Delivery City *</label>
+                                <select id="customerCity" required
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-lavender-500 focus:ring-2 focus:ring-lavender-200 transition">
+                                    <option value="Karachi">Karachi (Same/Next Day COD)</option>
+                                    <option value="Lahore">Lahore (2-3 Days COD)</option>
+                                    <option value="Islamabad">Islamabad (2-3 Days COD)</option>
+                                    <option value="Rawalpindi">Rawalpindi (2-3 Days COD)</option>
+                                    <option value="Faisalabad">Faisalabad (3-4 Days COD)</option>
+                                    <option value="Multan">Multan (3-4 Days COD)</option>
+                                    <option value="Peshawar">Peshawar (3-4 Days COD)</option>
+                                </select>
+                            </div>
+
+                            <!-- Pillow Model Selector -->
+                            <div>
+                                <label for="pillowModel" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-2">Select NindAI Model *</label>
+                                <select id="pillowModel" required
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-lavender-500 focus:ring-2 focus:ring-lavender-200 transition">
+                                    <option value="NindAI Pro (PKR 15,000)">NindAI Pro — PKR 15,000 (Snore + Cooling)</option>
+                                    <option value="NindAI Orthopedic Gel (PKR 11,500)">NindAI Orthopedic Gel — PKR 11,500</option>
+                                    <option value="NindAI Lite (PKR 8,500)">NindAI Lite — PKR 8,500</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Optional Notes -->
+                        <div>
+                            <label for="orderNotes" class="block text-xs font-semibold text-navy-900 uppercase tracking-wider mb-2">Delivery Address or Sleep Preference (Optional)</label>
+                            <textarea id="orderNotes" rows="2" placeholder="Street address, area, or specific neck support questions..."
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-lavender-500 focus:ring-2 focus:ring-lavender-200 transition"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-navy-900 to-navy-800 hover:from-lavender-600 hover:to-lavender-500 text-white font-semibold text-sm shadow-lg transition duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Submit Sample Order Request</span>
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation Message Box (Hidden by Default) -->
+                    <div id="confirmationBox" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-display font-bold text-base text-emerald-950">Order Request Received!</h4>
+                                <p id="confirmationText" class="text-xs sm:text-sm text-emerald-800 mt-1 leading-relaxed"></p>
+                                <button onclick="resetOrderForm()" class="mt-3 text-xs font-semibold text-emerald-700 hover:text-emerald-900 underline cursor-pointer">
+                                    Place Another Sample Request
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 py-10 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-moon text-lavender-400"></i>
+                <span class="font-display font-bold text-white">Nind<span class="text-lavender-400">AI</span> Pakistan</span>
+            </div>
+            <p class="text-xs text-center sm:text-right">
+                © 2026 NindAI Smart Sleep Solutions. Academic Business Prototype for BBA Financial Management.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript Logic -->
+    <script>
+        // Format numbers into Pakistani Rupees (e.g., PKR 660,000)
+        function formatPKR(amount) {
+            const sign = amount < 0 ? '-' : '';
+            const absVal = Math.abs(Math.round(amount));
+            return `${sign}PKR ${absVal.toLocaleString('en-US')}`;
+        }
+
+        // Calculator Elements
+        const unitsSlider = document.getElementById('unitsSlider');
+        const unitsInput = document.getElementById('unitsInput');
+        const priceSlider = document.getElementById('priceSlider');
+        const priceInput = document.getElementById('priceInput');
+        const expenseSlider = document.getElementById('expenseSlider');
+        const expenseInput = document.getElementById('expenseInput');
+
+        const displayRevenue = document.getElementById('displayRevenue');
+        const displayExpenses = document.getElementById('displayExpenses');
+        const displayProfit = document.getElementById('displayProfit');
+        const displayMargin = document.getElementById('displayMargin');
+        const profitStatusBadge = document.getElementById('profitStatusBadge');
+        const paybackNote = document.getElementById('paybackNote');
+
+        const STARTUP_CAPITAL = 600000;
+
+        function updateFinancials() {
+            const units = parseFloat(unitsInput.value) || 0;
+            const avgPrice = parseFloat(priceInput.value) || 0;
+            const expenses = parseFloat(expenseInput.value) || 0;
+
+            const revenue = units * avgPrice;
+            const netProfit = revenue - expenses;
+            const margin = revenue > 0 ? ((netProfit / revenue) * 100) : 0;
+
+            displayRevenue.textContent = formatPKR(revenue);
+            displayExpenses.textContent = formatPKR(expenses);
+            displayProfit.textContent = formatPKR(netProfit);
+            displayMargin.textContent = `${margin.toFixed(2)}%`;
+
+            if (netProfit > 0) {
+                displayProfit.className = 'font-display text-3xl sm:text-5xl font-extrabold text-emerald-400';
+                profitStatusBadge.className = 'text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300';
+                profitStatusBadge.textContent = 'Profitable';
+                const paybackMonths = (STARTUP_CAPITAL / netProfit).toFixed(1);
+                paybackNote.innerHTML = `At this rate, initial startup capital (PKR 600,000) is recovered in <strong class="text-white">${paybackMonths} months</strong>.`;
+            } else if (netProfit === 0) {
+                displayProfit.className = 'font-display text-3xl sm:text-5xl font-extrabold text-amber-300';
+                profitStatusBadge.className = 'text-xs font-bold px-3 py-1 rounded-full bg-amber-500/20 text-amber-300';
+                profitStatusBadge.textContent = 'Break-Even';
+                paybackNote.innerHTML = `Revenue equals monthly expenses. Increase unit sales or average price to generate positive cash flow.`;
+            } else {
+                displayProfit.className = 'font-display text-3xl sm:text-5xl font-extrabold text-rose-400';
+                profitStatusBadge.className = 'text-xs font-bold px-3 py-1 rounded-full bg-rose-500/20 text-rose-300';
+                profitStatusBadge.textContent = 'Net Loss';
+                paybackNote.innerHTML = `Monthly expenses exceed revenue by <strong class="text-rose-300">${formatPKR(Math.abs(netProfit))}</strong>. Adjust volume or costs to reach break-even.`;
+            }
+        }
+
+        // Sync Sliders and Numeric Inputs
+        function bindControls(slider, input) {
+            slider.addEventListener('input', () => {
+                input.value = slider.value;
+                updateFinancials();
+            });
+            input.addEventListener('input', () => {
+                slider.value = input.value;
+                updateFinancials();
+            });
+        }
+
+        bindControls(unitsSlider, unitsInput);
+        bindControls(priceSlider, priceInput);
+        bindControls(expenseSlider, expenseInput);
+
+        function resetCalculator() {
+            unitsSlider.value = 55;
+            unitsInput.value = 55;
+            priceSlider.value = 12000;
+            priceInput.value = 12000;
+            expenseSlider.value = 410000;
+            expenseInput.value = 410000;
+            updateFinancials();
+        }
+
+        // Select Product from Pricing Cards and Smooth Scroll to Order Form
+        function selectProduct(modelName) {
+            const selectEl = document.getElementById('pillowModel');
+            selectEl.value = modelName;
+            document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('customerName').focus();
+        }
+
+        // Order Form Submission Handling
+        const orderForm = document.getElementById('orderForm');
+        const confirmationBox = document.getElementById('confirmationBox');
+        const confirmationText = document.getElementById('confirmationText');
+
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('customerName').value.trim();
+            const phone = document.getElementById('customerPhone').value.trim();
+            const city = document.getElementById('customerCity').value;
+            const model = document.getElementById('pillowModel').value;
+            const refId = 'NIND-' + Math.floor(10000 + Math.random() * 90000);
+
+            confirmationText.innerHTML = `Thank you, <strong>${name}</strong>! Your sample order request (Ref: <strong>${refId}</strong>) for <strong>${model}</strong> in <strong>${city}</strong> has been logged. Our dispatch team will contact you on <strong>${phone}</strong> shortly.`;
+            
+            orderForm.classList.add('hidden');
+            confirmationBox.classList.remove('hidden');
+        });
+
+        function resetOrderForm() {
+            orderForm.reset();
+            confirmationBox.classList.add('hidden');
+            orderForm.classList.remove('hidden');
+        }
+
+        // Initialize Default Calculation on Page Load
+        window.onload = function() {
+            updateFinancials();
+        };
+    </script>
+</body>
+</html>
