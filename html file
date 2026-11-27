@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NindAI | Smart AI Sleep Solutions Pakistan</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-light: #1e293b;
+      --primary: #38bdf8;
+      --primary-dark: #0284c7;
+      --accent: #34d399;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    nav {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    section {
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2.section-title {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    p.section-subtitle {
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      max-width: 680px;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+      padding: 5rem 1.5rem;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--primary);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.85rem 1.6rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #0f172a;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .metric-box {
+      background: var(--surface-light);
+      padding: 0.75rem;
+      border-radius: 10px;
+    }
+
+    .metric-box strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.15rem;
+    }
+
+    .metric-box span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Products */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .card.featured {
+      border-color: var(--primary);
+      box-shadow: 0 0 25px rgba(56, 189, 248, 0.12);
+    }
+
+    .price {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0.75rem 0 1rem;
+    }
+
+    .card ul {
+      list-style: none;
+      margin-bottom: 1.5rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .card ul li {
+      padding: 0.35rem 0;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+    }
+
+    /* Startup Costs & Funding */
+    .finance-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 2rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    th, td {
+      padding: 0.9rem 1.1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: var(--surface-light);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    tr.total-row td {
+      font-weight: 800;
+      color: var(--accent);
+      background: rgba(52, 211, 153, 0.08);
+    }
+
+    .funding-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .funding-item {
+      margin-bottom: 1.2rem;
+    }
+
+    .funding-item-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: var(--surface-light);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+    }
+
+    /* Calculator */
+    .calc-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+
+    .control-group {
+      margin-bottom: 1.35rem;
+    }
+
+    .control-group label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.95rem;
+      margin-bottom: 0.45rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .control-group input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .control-group input[type="number"] {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .results-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .stat-line {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.98rem;
+    }
+
+    .stat-line.highlight {
+      border-bottom: none;
+      padding-top: 0.5rem;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    /* Order Form */
+    .order-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+    }
+
+    .form-field {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-field label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+      color: var(--muted);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .confirmation-banner {
+      display: none;
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 8px;
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero, .finance-grid, .calc-wrapper, .order-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Nind<span>AI</span> Pakistan</div>
+    <nav>
+      <a href="#about">Overview</a>
+      <a href="#products">Products &amp; Pricing</a>
+      <a href="#startup">Startup Costs</a>
+      <a href="#calculator">Profit Calculator</a>
+      <a href="#order">Order Request</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="about">
+    <div class="hero">
+      <div>
+        <span class="badge">AI-Powered Sleep Health • Made for Pakistan</span>
+        <h1>Rest Smarter with <span>NindAI</span> Smart Pillows</h1>
+        <p>
+          NindAI combines high-density orthopedic memory foam with non-invasive biometric sensors and AI sleep tracking. Designed to reduce snoring, relieve cervical neck strain, and optimize deep sleep cycles—all synced to your smartphone.
+        </p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Explore Models</a>
+          <a href="#calculator" class="btn btn-outline">View Financial Model</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <svg width="220" height="120" viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="25" width="180" height="70" rx="28" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+          <path d="M45 60 Q70 38, 95 60 T145 60 T180 60" stroke="#34d399" stroke-width="3" fill="none"/>
+          <circle cx="172" cy="44" r="5" fill="#38bdf8"/>
+        </svg>
+        <h3 style="margin-top:0.5rem;">Live Sleep Telemetry</h3>
+        <p style="font-size:0.85rem; color:var(--muted);">Real-time posture, breathing &amp; snoring analytics</p>
+        <div class="metrics-row">
+          <div class="metric-box">
+            <strong>92%</strong>
+            <span>Sleep Score</span>
+          </div>
+          <div class="metric-box">
+            <strong>-68%</strong>
+            <span>Snore Reduction</span>
+          </div>
+          <div class="metric-box">
+            <strong>14 Days</strong>
+            <span>Battery Life</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products">
+    <div class="container">
+      <h2 class="section-title">Products &amp; Pricing (PKR)</h2>
+      <p class="section-subtitle">Direct-to-consumer smart sleep lineup engineered for durability, breathability in Pakistani climates, and everyday affordability.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <span class="badge">Entry Smart Model</span>
+            <h3>NindAI Lite</h3>
+            <div class="price">PKR 8,500</div>
+            <ul>
+              <li>Ergonomic contouring memory foam</li>
+              <li>Sleep cycle &amp; duration sensor strip</li>
+              <li>Gentle smart wake-up vibration alarm</li>
+              <li>Bluetooth mobile app sync (iOS/Android)</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" onclick="selectProduct('NindAI Lite (PKR 8,500)')">Select Model</button>
+        </div>
+
+        <div class="card featured">
+          <div>
+            <span class="badge" style="background:rgba(52,211,153,0.18); color:var(--accent); border-color:var(--accent);">Most Popular</span>
+            <h3>NindAI Pro</h3>
+            <div class="price">PKR 15,000</div>
+            <ul>
+              <li>AI acoustic snoring detection &amp; auto-elevation</li>
+              <li>Dual-zone cervical neck support chambers</li>
+              <li>Heart-rate &amp; breathing rhythm tracking</li>
+              <li>Washable bamboo-cooling outer cover</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary" onclick="selectProduct('NindAI Pro (PKR 15,000)')">Select Model</button>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="badge">Cooling Therapy</span>
+            <h3>NindAI Orthopedic Gel</h3>
+            <div class="price">PKR 11,500</div>
+            <ul>
+              <li>Infused cooling gel layer for summer comfort</li>
+              <li>Posture alignment &amp; movement alerts</li>
+              <li>Orthopedic pressure-relief foam core</li>
+              <li>USB-C fast charging (14-day battery)</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" onclick="selectProduct('NindAI Orthopedic Gel (PKR 11,500)')">Select Model</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Startup Costs & Sources of Funds -->
+  <section id="startup">
+    <div class="container">
+      <h2 class="section-title">Startup Capital &amp; Funding Plan</h2>
+      <p class="section-subtitle">Initial capital requirement of PKR 600,000 structured to keep fixed overhead lean while prioritizing product quality and digital customer acquisition.</p>
+
+      <div class="finance-grid">
+        <div>
+          <table>
+            <thead>
+              <tr>
+                <th>Startup Expense Category</th>
+                <th>Details</th>
+                <th>Estimated Cost (PKR)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Initial Inventory &amp; Assembly</td>
+                <td>45 units (foam molds, sensors, covers)</td>
+                <td>270,000</td>
+              </tr>
+              <tr>
+                <td>Digital Marketing &amp; Launch</td>
+                <td>Meta/Instagram ads, influencer demos</td>
+                <td>120,000</td>
+              </tr>
+              <tr>
+                <td>Working Capital Reserve</td>
+                <td>Emergency buffer &amp; courier COD float</td>
+                <td>100,000</td>
+              </tr>
+              <tr>
+                <td>Website, App UI &amp; Branding</td>
+                <td>Domain, hosting, companion app MVP</td>
+                <td>65,000</td>
+              </tr>
+              <tr>
+                <td>Packaging &amp; Legal Setup</td>
+                <td>Custom boxes, NTN registration</td>
+                <td>45,000</td>
+              </tr>
+              <tr class="total-row">
+                <td colspan="2">Total Initial Startup Capital Required</td>
+                <td>PKR 600,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="funding-box">
+          <h3 style="margin-bottom:1rem;">Sources of Funds</h3>
+          <div class="funding-item">
+            <div class="funding-item-header">
+              <span>Personal Savings (50%)</span>
+              <strong>PKR 300,000</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:50%;"></div></div>
+          </div>
+
+          <div class="funding-item">
+            <div class="funding-item-header">
+              <span>Family Support - Interest Free (30%)</span>
+              <strong>PKR 180,000</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:30%; background:var(--accent);"></div></div>
+          </div>
+
+          <div class="funding-item">
+            <div class="funding-item-header">
+              <span>Co-Founder / Partner Equity (20%)</span>
+              <strong>PKR 120,000</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:20%; background:#a78bfa;"></div></div>
+          </div>
+
+          <p style="font-size:0.85rem; color:var(--muted); margin-top:1rem;">
+            Zero bank debt ensures no monthly interest burden during the first 6 months of market entry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Financial & Profit Calculator -->
+  <section id="calculator">
+    <div class="container">
+      <h2 class="section-title">Monthly Sales &amp; Profit Calculator</h2>
+      <p class="section-subtitle">Interactive financial model illustrating monthly unit sales, operating expenses (COGS, ads, courier, utilities), and net profit in PKR.</p>
+
+      <div class="calc-wrapper">
+        <div>
+          <div class="control-group">
+            <label>
+              <span>Monthly Units Sold</span>
+              <strong id="unitsLabel" style="color:var(--primary);">55 units</strong>
+            </label>
+            <input type="range" id="unitsInput" min="10" max="200" value="55" oninput="calculateProfit()" />
+          </div>
+
+          <div class="control-group">
+            <label>
+              <span>Average Selling Price per Pillow (PKR)</span>
+            </label>
+            <input type="number" id="priceInput" value="12000" step="500" oninput="calculateProfit()" />
+          </div>
+
+          <div class="control-group">
+            <label>
+              <span>Total Monthly Expenses (COGS + Marketing + Delivery) (PKR)</span>
+            </label>
+            <input type="number" id="expenseInput" value="410000" step="5000" oninput="calculateProfit()" />
+          </div>
+
+          <p style="font-size:0.83rem; color:var(--muted);">
+            *Baseline assumption: 55 units @ PKR 12,000 avg price = PKR 660,000 sales minus PKR 410,000 total monthly expenses.
+          </p>
+        </div>
+
+        <div class="results-panel">
+          <div class="stat-line">
+            <span>Estimated Monthly Sales (Revenue)</span>
+            <strong id="revOutput">PKR 660,000</strong>
+          </div>
+          <div class="stat-line">
+            <span>Estimated Monthly Expenses</span>
+            <strong id="expOutput" style="color:#f87171;">PKR 410,000</strong>
+          </div>
+          <div class="stat-line">
+            <span>Net Profit Margin</span>
+            <strong id="marginOutput">37.9%</strong>
+          </div>
+          <div class="stat-line">
+            <span>Startup Capital Payback Period</span>
+            <strong id="paybackOutput">2.4 Months</strong>
+          </div>
+          <div class="stat-line highlight">
+            <span>Expected Monthly Net Profit</span>
+            <span id="profitOutput">PKR 250,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Request & Contact -->
+  <section id="order">
+    <div class="container">
+      <h2 class="section-title">Sample Order Request &amp; Contact</h2>
+      <p class="section-subtitle">Place a pre-order inquiry with Cash on Delivery (COD) across major Pakistani cities.</p>
+
+      <div class="order-grid">
+        <form id="orderForm" onsubmit="submitOrder(event)">
+          <div class="form-field">
+            <label for="custName">Full Name</label>
+            <input type="text" id="custName" placeholder="e.g., Ayesha Khan" required />
+          </div>
+
+          <div class="form-field">
+            <label for="custPhone">Phone / WhatsApp Number</label>
+            <input type
