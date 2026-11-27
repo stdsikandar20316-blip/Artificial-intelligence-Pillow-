@@ -1,0 +1,324 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NindAI | Smart AI Sleep Solutions Pakistan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#070B19',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        lavender: {
+                            50: '#F5F3FF',
+                            100: '#EDE9FE',
+                            200: '#DDD6FE',
+                            300: '#C4B5FD',
+                            400: '#A78BFA',
+                            500: '#8B5CF6',
+                            600: '#7C3AED',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #8B5CF6;
+            cursor: pointer;
+            margin-top: -6px;
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+            transition: transform 0.15s ease-in-out;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #334155;
+            border-radius: 999px;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(196, 181, 253, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-lavender-500 selection:text-white">
+
+    <!-- Top Academic Banner -->
+    <div class="bg-navy-950 text-lavender-200 text-xs py-2 px-4 text-center border-b border-navy-800">
+        <span>BBA Financial Management Prototype • Course Instructor: Huma Abubakar • All Figures in PKR</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md text-white border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-lavender-400 to-lavender-600 flex items-center justify-center shadow-lg shadow-lavender-500/30">
+                        <i class="fa-solid fa-moon text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-xl tracking-tight text-white">Nind<span class="text-lavender-400">AI</span></span>
+                        <span class="hidden sm:inline-block text-[10px] uppercase tracking-widest text-lavender-300 ml-2 bg-navy-800 px-2 py-0.5 rounded-full">Pakistan</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#products" class="hover:text-lavender-300 transition">Products & Pricing</a>
+                    <a href="#startup-costs" class="hover:text-lavender-300 transition">Startup Capital</a>
+                    <a href="#calculator" class="hover:text-lavender-300 transition">Profit Calculator</a>
+                    <a href="#order" class="hover:text-lavender-300 transition">Sample Order</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="flex items-center space-x-3">
+                    <a href="#order" class="bg-lavender-500 hover:bg-lavender-600 text-white text-sm font-semibold px-4 py-2 rounded-xl transition shadow-md shadow-lavender-500/20">
+                        Pre-Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-navy-950 via-navy-900 to-navy-800 text-white pt-16 pb-24 lg:pt-24 lg:pb-32">
+        <!-- Decorative Ambient Glows -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-lavender-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-navy-800/80 border border-lavender-400/30 rounded-full px-4 py-1.5 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-lavender-400 animate-pulse"></span>
+                        <span class="text-xs font-medium text-lavender-200 tracking-wide">Smart AI Sleep Solutions Pakistan</span>
+                    </div>
+                    
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                        Meet <span class="text-transparent bg-clip-text bg-gradient-to-r from-lavender-300 via-lavender-400 to-indigo-300">NindAI</span>:<br>
+                        Engineered for Deep Pakistani Sleep.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Say goodbye to restless summer nights, cervical neck strain, and snoring. NindAI combines orthopedic memory foam with embedded acoustic sensors and active micro-cooling tailored for urban lifestyles in Karachi, Lahore, and Islamabad.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#products" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-lavender-500 hover:bg-lavender-600 text-white font-semibold text-sm shadow-lg shadow-lavender-500/30 transition flex items-center justify-center gap-2">
+                            <span>Explore Smart Pillows</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#calculator" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 text-lavender-200 font-semibold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>View Financial Model</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-navy-800 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display text-2xl font-bold text-white">94%</p>
+                            <p class="text-xs text-slate-400">Snore Reduction</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl font-bold text-lavender-300">-4°C</p>
+                            <p class="text-xs text-slate-400">Active Gel Cooling</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl font-bold text-white">PKR 8.5k</p>
+                            <p class="text-xs text-slate-400">Starting Price</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Visual Illustration -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-wave-square text-lavender-400"></i>
+                                <span class="text-xs font-semibold uppercase tracking-wider text-lavender-200">Live Sleep Telemetry Demo</span>
+                            </div>
+                            <span class="text-xs bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-full font-medium">AI Active</span>
+                        </div>
+
+                        <!-- Custom SVG Smart Pillow Graphic -->
+                        <div class="bg-navy-950/80 rounded-2xl p-6 mb-6 border border-navy-800 flex flex-col items-center">
+                            <svg viewBox="0 0 320 150" class="w-full max-w-[280px] h-auto drop-shadow-lg">
+                                <defs>
+                                    <linearGradient id="pillowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#EDE9FE" />
+                                        <stop offset="50%" stop-color="#DDD6FE" />
+                                        <stop offset="100%" stop-color="#A78BFA" />
+                                    </linearGradient>
+                                    <filter id="glow">
+                                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                        <feMerge>
+                                            <feMergeNode in="coloredBlur"/>
+                                            <feMergeNode in="SourceGraphic"/>
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <!-- Ergonomic Pillow Shape -->
+                                <path d="M40,40 Q160,20 280,40 Q295,75 280,110 Q160,130 40,110 Q25,75 40,40 Z" fill="url(#pillowGrad)" />
+                                <!-- Contour Line -->
+                                <path d="M60,55 Q160,42 260,55" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+                                <!-- Embedded AI Sensor Nodes -->
+                                <circle cx="110" cy="75" r="7" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5" filter="url(#glow)"/>
+                                <circle cx="160" cy="72" r="9" fill="#0F172A" stroke="#10B981" stroke-width="2.5" filter="url(#glow)"/>
+                                <circle cx="210" cy="75" r="7" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5" filter="url(#glow)"/>
+                                <!-- Connecting Neural Paths -->
+                                <line x1="117" y1="75" x2="151" y2="72" stroke="#7C3AED" stroke-width="1.5"/>
+                                <line x1="169" y1="72" x2="203" y2="75" stroke="#7C3AED" stroke-width="1.5"/>
+                            </svg>
+                            <p class="text-xs text-lavender-200 mt-3 font-medium">Dual Acoustic Mic + Micro-Elevation Air Bladder</p>
+                        </div>
+
+                        <!-- Simulated Sensor Readouts -->
+                        <div class="grid grid-cols-2 gap-3 text-left">
+                            <div class="bg-navy-900/90 p-3.5 rounded-xl border border-navy-700/70">
+                                <span class="text-[11px] text-slate-400 block">Cervical Alignment</span>
+                                <span class="text-sm font-bold text-white mt-0.5 block">Optimal (98%)</span>
+                            </div>
+                            <div class="bg-navy-900/90 p-3.5 rounded-xl border border-navy-700/70">
+                                <span class="text-[11px] text-slate-400 block">Surface Temp</span>
+                                <span class="text-sm font-bold text-lavender-300 mt-0.5 block">22.5°C Cooling</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PRODUCTS & PRICING SECTION (PKR) -->
+    <section id="products" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-lavender-600 font-semibold text-xs uppercase tracking-widest bg-lavender-50 px-3 py-1 rounded-full">Product Lineup</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-900 mt-3 mb-4">Smart Comfort for Every Sleeper</h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Locally assembled in Pakistan with imported micro-sensors and breathable hypoallergenic bamboo covers. Select a model to pre-populate your sample order.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Tier 1: NindAI Lite -->
+                <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 flex flex-col justify-between hover:shadow-xl hover:border-lavender-300 transition duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="bg-slate-200 text-navy-800 text-xs font-semibold px-3 py-1 rounded-full">Essential</span>
+                            <i class="fa-solid fa-feather text-lavender-500 text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-navy-900">NindAI Lite</h3>
+                        <p class="text-xs text-slate-500 mt-1 mb-6">Smart Sleep Tracking & Ergonomic Support</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-slate-200">
+                            <span class="text-sm text-slate-500 font-medium">PKR</span>
+                            <span class="font-display text-4xl font-extrabold text-navy-900">8,500</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>High-density orthopedic memory foam</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Bluetooth sleep cycle & REM tracker app</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Gentle vibration smart wake-up alarm</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-600 mt-1"></i>
+                                <span>Washable organic cotton cover</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectProduct('NindAI Lite (PKR 8,500)')" class="w-full py-3.5 px-5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>Add to Order</span>
+                    </button>
+                </div>
+
+                <!-- Tier 2: NindAI Pro (Featured / Most Popular) -->
+                <div class="bg-navy-900 text-white rounded-3xl p-8 border-2 border-lavender-400 shadow-2xl relative flex flex-col justify-between transform md:-translate-y-3">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-lavender-500 to-indigo-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
+                        Most Popular Flagship
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-start mb-4 mt-2">
+                            <span class="bg-lavender-500/20 text-lavender-300 text-xs font-semibold px-3 py-1 rounded-full">AI Flagship</span>
+                            <i class="fa-solid fa-microchip text-lavender-400 text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white">NindAI Pro</h3>
+                        <p class="text-xs text-lavender-200 mt-1 mb-6">Snore-Detect & Active Temperature Control</p>
+                        
+                        <div class="mb-6 pb-6 border-b border-navy-700">
+                            <span class="text-sm text-lavender-300 font-medium">PKR</span>
+                            <span class="font-display text-4xl font-extrabold text-white">15,000</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span><strong class="text-white">AI Snore-Detect:</strong> Auto-adjusts head elevation gently</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span><strong class="text-white">Dual-Zone Climate:</strong> Active cooling (18°C–28°C)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span>Full iOS & Android AI Sleep Coach dashboard</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-lavender-400 mt-1"></i>
+                                <span>1-Year replacement warranty across Pakistan</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectProduct('NindAI Pro (PKR 15,000)')" class="w-full py-3.5 px-5 rounded-xl bg-lavender-500 hover:bg-lavender-600 text-white font-semibold text-sm shadow-lg shadow-lavender-500/30 
